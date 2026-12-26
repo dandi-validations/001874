@@ -1,0 +1,8 @@
+--- Validation Summary ---
+Total issues: 35
+By severity:
+  INFO: 35
+By validator:
+  dandi: 35
+By standard:
+  DANDI-LAYOUT: 35
